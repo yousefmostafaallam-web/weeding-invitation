@@ -1,0 +1,1532 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>يوسف 🌹 ندى — دعوة زفاف</title>
+<meta name="description" content="دعوة زفاف يوسف وندى - ١ سبتمبر ٢٠٢٦">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Great+Vibes&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ============================================
+   CSS VARIABLES & THEME
+   ============================================ */
+:root {
+  --bg-primary: #faf8f5;
+  --bg-secondary: #f5f0ea;
+  --bg-card: rgba(255, 253, 250, 0.85);
+  --text-primary: #2c2418;
+  --text-secondary: #6b5d4d;
+  --text-muted: #9b8d7d;
+  --gold: #c9a84c;
+  --gold-light: #e8d48b;
+  --gold-dark: #a07c2a;
+  --gold-glow: rgba(201, 168, 76, 0.4);
+  --accent: #d4a855;
+  --border: rgba(201, 168, 76, 0.2);
+  --glass: rgba(255, 253, 250, 0.6);
+  --glass-border: rgba(201, 168, 76, 0.15);
+  --shadow: 0 8px 32px rgba(44, 36, 24, 0.08);
+  --shadow-lg: 0 20px 60px rgba(44, 36, 24, 0.12);
+  --heart: #c75050;
+  --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+[data-theme="dark"] {
+  --bg-primary: #1a1611;
+  --bg-secondary: #231e17;
+  --bg-card: rgba(35, 30, 23, 0.85);
+  --text-primary: #f0e8dc;
+  --text-secondary: #c4b8a8;
+  --text-muted: #8a7e6e;
+  --gold: #d4b45c;
+  --gold-light: #e8d48b;
+  --gold-dark: #b08930;
+  --gold-glow: rgba(212, 180, 92, 0.3);
+  --border: rgba(212, 180, 92, 0.15);
+  --glass: rgba(35, 30, 23, 0.7);
+  --glass-border: rgba(212, 180, 92, 0.1);
+  --shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+/* ============================================
+   RESET & BASE
+   ============================================ */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: var(--gold) var(--bg-secondary);
+}
+
+body {
+  font-family: 'Amiri', serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  transition: background var(--transition), color var(--transition);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--gold);
+  color: #fff;
+}
+
+/* ============================================
+   SCROLL PROGRESS
+   ============================================ */
+.scroll-progress {
+  position: fixed; top: 0; left: 0; right: 0;
+  height: 3px; z-index: 10000;
+  background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-light));
+  transform-origin: left; transform: scaleX(0);
+  transition: none;
+}
+
+/* ============================================
+   INTRO CARD (matching reference design)
+   ============================================ */
+.intro-screen {
+  position: fixed; inset: 0; z-index: 9999;
+  background: #e8e2da;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  transition: opacity 1.2s ease, visibility 1.2s ease;
+  overflow: hidden;
+}
+
+.intro-screen.hidden {
+  opacity: 0; visibility: hidden; pointer-events: none;
+}
+
+/* Lace border texture */
+.intro-lace {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 0% 0%, rgba(255,255,255,0.5) 0%, transparent 40%),
+    radial-gradient(ellipse at 100% 0%, rgba(255,255,255,0.4) 0%, transparent 35%),
+    radial-gradient(ellipse at 0% 100%, rgba(255,255,255,0.4) 0%, transparent 35%),
+    radial-gradient(ellipse at 100% 100%, rgba(255,255,255,0.5) 0%, transparent 40%);
+  pointer-events: none;
+}
+
+.intro-card {
+  position: relative;
+  width: clamp(310px, 88vw, 400px);
+  max-height: 92vh;
+  background: linear-gradient(178deg, #f9f5ef, #f5f0e7, #f2ecdf);
+  border-radius: 18px;
+  box-shadow: 0 15px 60px rgba(0,0,0,0.15), 0 0 0 1px rgba(0,0,0,0.03);
+  display: flex; flex-direction: column;
+  align-items: center;
+  padding: 0 0 clamp(1.5rem, 4vh, 2.5rem);
+  overflow: hidden;
+  opacity: 0;
+  transform: scale(0.94);
+  animation: introCardIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.2s;
+}
+
+@keyframes introCardIn {
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Envelope at top of card */
+.intro-envelope {
+  position: relative;
+  width: 100%;
+  display: flex; flex-direction: column; align-items: center;
+  padding-top: clamp(1.5rem, 4vh, 2.5rem);
+  margin-bottom: clamp(0.5rem, 2vh, 1rem);
+}
+
+.intro-env-wrapper {
+  position: relative;
+  width: clamp(180px, 55vw, 240px);
+  height: clamp(120px, 35vw, 160px);
+}
+
+/* Envelope back */
+.intro-env-back {
+  position: absolute; inset: 0;
+  background: linear-gradient(160deg, #f0e8d8, #e8dece);
+  border-radius: 6px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+  border: 1px solid rgba(201,168,76,0.12);
+}
+
+/* Envelope flap (opened) */
+.intro-env-flap {
+  position: absolute;
+  top: -1px; left: -1px; right: -1px;
+  height: 65%;
+  background: linear-gradient(175deg, #ede5d5, #e5dbca);
+  clip-path: polygon(0 0, 50% 75%, 100% 0);
+  border: 1px solid rgba(201,168,76,0.1);
+  z-index: 1;
+}
+
+/* Couple illustration container */
+.intro-couple {
+  position: absolute;
+  top: -35%; left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  opacity: 0;
+  animation: coupleReveal 0.8s ease forwards 0.6s;
+}
+
+@keyframes coupleReveal {
+  from { opacity: 0; transform: translateX(-50%) translateY(15px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+.intro-couple svg {
+  width: clamp(130px, 38vw, 180px);
+  height: auto;
+}
+
+/* Names section */
+.intro-names-section {
+  text-align: center;
+  margin-bottom: clamp(0.8rem, 2.5vh, 1.5rem);
+  opacity: 0;
+  animation: fadeSlideUp 0.8s ease forwards 1s;
+}
+
+.intro-name {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(2.2rem, 7vw, 3rem);
+  color: #3a3028;
+  display: inline-block;
+}
+
+.intro-amp {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(1.2rem, 3.5vw, 1.6rem);
+  color: #b09060;
+  display: inline-block;
+  margin: 0 0.3rem;
+  vertical-align: super;
+}
+
+/* Gold ornamental divider */
+.intro-ornament {
+  width: clamp(160px, 50vw, 220px);
+  height: 25px;
+  margin: clamp(0.3rem, 1.5vh, 0.8rem) auto;
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards 1.3s;
+}
+
+/* Details section */
+.intro-details {
+  text-align: center;
+  opacity: 0;
+  animation: fadeSlideUp 0.8s ease forwards 1.4s;
+}
+
+.intro-date-main {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.3rem, 4.5vw, 1.7rem);
+  font-weight: 700;
+  color: #3a3028;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.2rem;
+}
+
+.intro-date-year {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(1.1rem, 3.5vw, 1.4rem);
+  font-weight: 600;
+  color: #3a3028;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 0.6rem;
+}
+
+.intro-date-year::before, .intro-date-year::after {
+  content: '—';
+  color: var(--gold);
+  margin: 0 0.4em;
+  font-weight: 300;
+}
+
+.intro-venue-line {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(0.95rem, 3vw, 1.15rem);
+  color: #5a4e40;
+  line-height: 1.7;
+  font-weight: 500;
+}
+
+/* Bottom ornament */
+.intro-bottom-ornament {
+  margin-top: clamp(0.8rem, 2.5vh, 1.5rem);
+  opacity: 0;
+  animation: fadeIn 0.8s ease forwards 1.6s;
+}
+
+/* Tap hint */
+.intro-hint {
+  position: absolute;
+  bottom: clamp(8px, 2vh, 16px);
+  font-family: 'Amiri', serif;
+  font-size: 0.8rem;
+  color: #b8a88a;
+  opacity: 0;
+  animation: hintPulse 2.5s ease-in-out infinite 2.2s;
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn { to { opacity: 1; } }
+
+@keyframes hintPulse {
+  0%, 100% { opacity: 0.4; }
+  50% { opacity: 0.8; }
+}
+
+/* (envelope removed - merged into intro card) */
+
+/* ============================================
+   MAIN CONTENT
+   ============================================ */
+.main-content {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 1.2s ease 0.5s, transform 1.2s ease 0.5s;
+  pointer-events: none;
+}
+
+.main-content.visible {
+  opacity: 1; transform: translateY(0);
+  pointer-events: all;
+}
+
+/* ============================================
+   NAVIGATION
+   ============================================ */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 1000;
+  padding: 0.8rem 1.5rem;
+  display: flex; align-items: center; justify-content: space-between;
+  background: var(--glass);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass-border);
+  transform: translateY(-100%);
+  transition: transform 0.5s ease, background 0.3s ease;
+}
+
+.nav.visible { transform: translateY(0); }
+
+.nav-logo {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.5rem;
+  color: var(--gold);
+}
+
+.nav-links {
+  display: flex; gap: 0.4rem;
+  align-items: center;
+  list-style: none;
+}
+
+.nav-links a {
+  font-family: 'Amiri', serif;
+  color: var(--text-secondary);
+  text-decoration: none;
+  padding: 0.4rem 0.6rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  transition: color var(--transition), background var(--transition);
+}
+
+.nav-links a:hover, .nav-links a.active {
+  color: var(--gold);
+  background: rgba(201,168,76,0.08);
+}
+
+.nav-controls {
+  display: flex; gap: 0.6rem; align-items: center;
+}
+
+.theme-toggle, .audio-toggle {
+  width: 36px; height: 36px;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--glass);
+  color: var(--text-secondary);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: all var(--transition);
+  font-size: 0.9rem;
+}
+
+.theme-toggle:hover, .audio-toggle:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  box-shadow: 0 0 15px var(--gold-glow);
+}
+
+/* ============================================
+   SECTIONS COMMON
+   ============================================ */
+section {
+  position: relative;
+  padding: clamp(3rem, 8vw, 6rem) clamp(1.2rem, 5vw, 3rem);
+  overflow: hidden;
+}
+
+.section-ornament {
+  display: flex; align-items: center; justify-content: center;
+  gap: 1rem; margin-bottom: 2rem;
+}
+
+.ornament-line {
+  width: 60px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+}
+
+.ornament-diamond {
+  width: 8px; height: 8px;
+  background: var(--gold);
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.section-title {
+  font-family: 'Aref Ruqaa', serif;
+  font-size: clamp(1.6rem, 5vw, 2.4rem);
+  color: var(--text-primary);
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  font-family: 'Amiri', serif;
+  font-size: clamp(0.95rem, 2.5vw, 1.1rem);
+  color: var(--text-muted);
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.9;
+}
+
+/* REVEAL ANIMATIONS */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.revealed {
+  opacity: 1; transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 0.15s; }
+.reveal-delay-2 { transition-delay: 0.3s; }
+.reveal-delay-3 { transition-delay: 0.45s; }
+.reveal-delay-4 { transition-delay: 0.6s; }
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+.hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse at 30% 20%, rgba(201,168,76,0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 70% 80%, rgba(201,168,76,0.05) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 50%, rgba(201,168,76,0.03) 0%, transparent 70%);
+}
+
+.hero-particles {
+  position: absolute; inset: 0;
+  pointer-events: none; overflow: hidden;
+}
+
+.hero-bismillah {
+  font-family: 'Aref Ruqaa', serif;
+  font-size: clamp(1rem, 3vw, 1.3rem);
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  opacity: 0;
+  animation: fadeSlideUp 1s ease forwards 0.3s;
+}
+
+.hero-names {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.hero-names-text {
+  font-family: 'Aref Ruqaa', serif;
+  font-size: clamp(3rem, 10vw, 5.5rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+  opacity: 0;
+  animation: nameReveal 1.2s ease forwards 0.6s;
+}
+
+.hero-heart {
+  display: inline-block;
+  font-size: 0.55em;
+  vertical-align: middle;
+  margin: 0 0.05em;
+  animation: heartBeat 1.5s ease-in-out infinite 2s;
+}
+
+@keyframes heartBeat {
+  0%, 100% { transform: scale(1); }
+  10% { transform: scale(1.2); }
+  20% { transform: scale(1); }
+  30% { transform: scale(1.15); }
+  40% { transform: scale(1); }
+}
+
+@keyframes nameReveal {
+  0% { opacity: 0; transform: scale(0.9); filter: blur(8px); }
+  100% { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+.hero-dua {
+  font-family: 'Aref Ruqaa', serif;
+  font-size: clamp(0.95rem, 2.8vw, 1.15rem);
+  color: var(--text-secondary);
+  max-width: 500px;
+  line-height: 2;
+  opacity: 0;
+  animation: fadeSlideUp 1s ease forwards 1.2s;
+}
+
+.hero-gold-line {
+  width: 120px; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 1.5rem auto;
+  opacity: 0;
+  animation: fadeIn 1s ease forwards 1s;
+}
+
+.hero-date-label {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+  letter-spacing: 0.5em;
+  color: var(--gold);
+  text-transform: uppercase;
+  margin-top: 2rem;
+  opacity: 0;
+  animation: fadeSlideUp 1s ease forwards 1.5s;
+}
+
+.hero-scroll-hint {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%; transform: translateX(-50%);
+  display: flex; flex-direction: column;
+  align-items: center; gap: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  animation: scrollBounce 2s ease-in-out infinite;
+}
+
+.scroll-arrow {
+  width: 20px; height: 20px;
+  border-left: 1.5px solid var(--gold);
+  border-bottom: 1.5px solid var(--gold);
+  transform: rotate(-45deg);
+}
+
+@keyframes scrollBounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); opacity: 0.6; }
+  50% { transform: translateX(-50%) translateY(8px); opacity: 1; }
+}
+
+/* ============================================
+   COUNTDOWN SECTION
+   ============================================ */
+.countdown-section {
+  background: var(--bg-secondary);
+  text-align: center;
+}
+
+.countdown-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(0.8rem, 3vw, 1.5rem);
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.countdown-item {
+  background: var(--bg-card);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: clamp(1rem, 4vw, 1.8rem) 0.5rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.countdown-item:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.countdown-number {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 7vw, 3.2rem);
+  font-weight: 700;
+  color: var(--gold);
+  line-height: 1;
+  display: block;
+  min-height: 1.2em;
+}
+
+.countdown-label {
+  font-family: 'Amiri', serif;
+  font-size: clamp(0.7rem, 2vw, 0.85rem);
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+  display: block;
+  letter-spacing: 0.1em;
+}
+
+/* ============================================
+   STORY SECTION
+   ============================================ */
+.story-section { text-align: center; }
+
+.story-verse {
+  font-family: 'Aref Ruqaa', serif;
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+  color: var(--text-primary);
+  line-height: 2.2;
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  position: relative;
+}
+
+.story-verse::before, .story-verse::after {
+  content: '❦';
+  display: block;
+  color: var(--gold);
+  font-size: 1.5rem;
+  margin: 1rem 0;
+}
+
+.story-text {
+  font-family: 'Amiri', serif;
+  font-size: clamp(1rem, 2.5vw, 1.15rem);
+  color: var(--text-secondary);
+  line-height: 2;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+/* ============================================
+   EVENT DETAILS / TIMELINE
+   ============================================ */
+.details-section { text-align: center; }
+
+.timeline {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0; bottom: 0;
+  right: 50%;
+  width: 2px;
+  background: linear-gradient(180deg, transparent, var(--gold), transparent);
+  transform: translateX(1px);
+}
+
+.timeline-item {
+  position: relative;
+  padding: 1.5rem 0;
+  display: flex;
+  align-items: flex-start;
+}
+
+.timeline-item:nth-child(odd) {
+  flex-direction: row;
+  text-align: right;
+  padding-right: calc(50% + 2rem);
+}
+
+.timeline-item:nth-child(even) {
+  flex-direction: row-reverse;
+  text-align: left;
+  padding-left: calc(50% + 2rem);
+}
+
+.timeline-dot {
+  position: absolute;
+  right: 50%; top: 1.8rem;
+  transform: translateX(50%);
+  width: 14px; height: 14px;
+  background: var(--gold);
+  border-radius: 50%;
+  border: 3px solid var(--bg-primary);
+  box-shadow: 0 0 0 3px var(--gold-glow);
+  z-index: 2;
+}
+
+.timeline-content h3 {
+  font-family: 'Aref Ruqaa', serif;
+  font-size: 1.2rem;
+  color: var(--gold);
+  margin-bottom: 0.4rem;
+}
+
+.timeline-content p {
+  font-family: 'Amiri', serif;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: 0.95rem;
+}
+
+/* ============================================
+   VENUE SECTION
+   ============================================ */
+.venue-section {
+  background: var(--bg-secondary);
+  text-align: center;
+}
+
+.venue-card {
+  max-width: 500px;
+  margin: 0 auto;
+  background: var(--bg-card);
+  backdrop-filter: blur(15px);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: clamp(2rem, 5vw, 3rem);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.venue-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-light), var(--gold), var(--gold-dark));
+}
+
+.venue-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.venue-name {
+  font-family: 'Aref Ruqaa', serif;
+  font-size: clamp(1.4rem, 4vw, 1.8rem);
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.venue-name-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(1rem, 3vw, 1.2rem);
+  color: var(--gold);
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+
+.venue-btn {
+  display: inline-flex; align-items: center; gap: 0.6rem;
+  font-family: 'Amiri', serif;
+  font-size: 1rem;
+  color: #fff;
+  background: linear-gradient(135deg, var(--gold-dark), var(--gold));
+  border: none; border-radius: 50px;
+  padding: 0.9rem 2rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px var(--gold-glow);
+}
+
+.venue-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px var(--gold-glow);
+}
+
+.venue-btn svg {
+  width: 18px; height: 18px; fill: currentColor;
+}
+
+
+
+/* ============================================
+   SCHEDULE SECTION
+   ============================================ */
+.schedule-section {
+  background: var(--bg-secondary);
+  text-align: center;
+}
+
+.schedule-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.schedule-card {
+  display: flex; align-items: center; gap: 1.2rem;
+  background: var(--bg-card);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.2rem 1.5rem;
+  text-align: right;
+  transition: all 0.3s ease;
+}
+
+.schedule-card:hover {
+  transform: translateX(-4px);
+  border-color: var(--gold);
+  box-shadow: var(--shadow);
+}
+
+.schedule-time {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--gold);
+  min-width: 50px;
+  flex-shrink: 0;
+}
+
+.schedule-divider {
+  width: 2px; height: 35px;
+  background: linear-gradient(180deg, transparent, var(--gold), transparent);
+  flex-shrink: 0;
+}
+
+.schedule-info h4 {
+  font-family: 'Aref Ruqaa', serif;
+  font-size: 1rem;
+  color: var(--text-primary);
+  margin-bottom: 0.2rem;
+}
+
+.schedule-info p {
+  font-family: 'Amiri', serif;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: var(--bg-secondary);
+  border-top: 1px solid var(--border);
+}
+
+.footer-names {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(2rem, 6vw, 3rem);
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+}
+
+.footer-heart { color: var(--heart); }
+
+.footer-text {
+  font-family: 'Amiri', serif;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+/* ============================================
+   BACK TO TOP
+   ============================================ */
+.back-to-top {
+  position: fixed;
+  bottom: 2rem; left: 2rem;
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  color: var(--gold);
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.2rem;
+  opacity: 0; visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 100;
+  box-shadow: var(--shadow);
+}
+
+.back-to-top.visible { opacity: 1; visibility: visible; }
+
+.back-to-top:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 20px var(--gold-glow);
+}
+
+/* ============================================
+   FLOATING DECORATIONS
+   ============================================ */
+.floating-decor {
+  position: fixed; inset: 0;
+  pointer-events: none; z-index: 0;
+  overflow: hidden;
+}
+
+.float-element {
+  position: absolute;
+  opacity: 0.04;
+  color: var(--gold);
+  font-size: 1.5rem;
+  animation: floatGentle var(--dur, 10s) ease-in-out infinite var(--delay, 0s);
+}
+
+@keyframes floatGentle {
+  0%, 100% { transform: translate(0, 0) rotate(0); }
+  33% { transform: translate(10px, -20px) rotate(5deg); }
+  66% { transform: translate(-10px, 15px) rotate(-3deg); }
+}
+
+/* ============================================
+   SPARKLE CANVAS
+   ============================================ */
+.sparkle-canvas {
+  position: fixed; inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+
+  .timeline::before { right: auto; left: 1rem; }
+
+  .timeline-item:nth-child(odd),
+  .timeline-item:nth-child(even) {
+    flex-direction: row;
+    text-align: right;
+    padding-right: 0;
+    padding-left: 3rem;
+  }
+
+  .timeline-dot {
+    right: auto; left: 1rem;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 400px) {
+  .countdown-grid { gap: 0.5rem; }
+  .countdown-number { font-size: 1.8rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- SPARKLE CANVAS -->
+<canvas class="sparkle-canvas" id="sparkleCanvas"></canvas>
+
+<!-- SCROLL PROGRESS -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- FLOATING DECORATIONS -->
+<div class="floating-decor" id="floatingDecor"></div>
+
+<!-- ========== INTRO CARD ========== -->
+<div class="intro-screen" id="introScreen">
+  <div class="intro-lace"></div>
+  <div class="intro-card">
+
+    <!-- Envelope at top with couple -->
+    <div class="intro-envelope">
+      <div class="intro-env-wrapper">
+        <div class="intro-env-back"></div>
+        <div class="intro-env-flap"></div>
+        <!-- Cute couple illustration -->
+        <div class="intro-couple">
+          <svg viewBox="0 0 200 160" xmlns="http://www.w3.org/2000/svg">
+            <!-- Groom -->
+            <g transform="translate(55, 20)">
+              <!-- Body/suit -->
+              <rect x="12" y="62" width="26" height="40" rx="4" fill="#4a4a4a"/>
+              <rect x="22" y="62" width="6" height="35" fill="#3a3a3a"/>
+              <!-- White shirt V -->
+              <polygon points="20,62 25,75 30,62" fill="#fff"/>
+              <!-- Tie -->
+              <polygon points="24,66 25,82 26,66" fill="#c75050" opacity="0.7"/>
+              <!-- Legs -->
+              <rect x="16" y="98" width="8" height="18" rx="2" fill="#3a3a3a"/>
+              <rect x="26" y="98" width="8" height="18" rx="2" fill="#3a3a3a"/>
+              <!-- Shoes -->
+              <ellipse cx="20" cy="117" rx="6" ry="3" fill="#2a2a2a"/>
+              <ellipse cx="30" cy="117" rx="6" ry="3" fill="#2a2a2a"/>
+              <!-- Head -->
+              <circle cx="25" cy="42" r="22" fill="#f5dcc8"/>
+              <!-- Hair -->
+              <path d="M5 35 C5 18, 18 8, 30 10 C42 12, 48 22, 46 35 C44 28, 35 22, 25 22 C15 22, 8 28, 5 35Z" fill="#6b4c30"/>
+              <path d="M6 35 C4 30, 8 25, 15 25" fill="#6b4c30"/>
+              <!-- Eyes -->
+              <circle cx="18" cy="40" r="5" fill="#fff"/>
+              <circle cx="32" cy="40" r="5" fill="#fff"/>
+              <circle cx="19" cy="40" r="3" fill="#2c2c2c"/>
+              <circle cx="33" cy="40" r="3" fill="#2c2c2c"/>
+              <circle cx="20" cy="39" r="1" fill="#fff"/>
+              <circle cx="34" cy="39" r="1" fill="#fff"/>
+              <!-- Blush -->
+              <ellipse cx="12" cy="47" rx="4" ry="2.5" fill="#f0b0a0" opacity="0.4"/>
+              <ellipse cx="38" cy="47" rx="4" ry="2.5" fill="#f0b0a0" opacity="0.4"/>
+              <!-- Smile -->
+              <path d="M20 50 Q25 55, 30 50" fill="none" stroke="#8a6a5a" stroke-width="1.2" stroke-linecap="round"/>
+              <!-- Arm reaching to bride -->
+              <path d="M38 72 C44 70, 48 68, 52 65" fill="none" stroke="#4a4a4a" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="53" cy="64" r="4" fill="#f5dcc8"/>
+            </g>
+            <!-- Bride -->
+            <g transform="translate(105, 20)">
+              <!-- Dress -->
+              <path d="M10 62 C10 62, 5 100, 0 118 L50 118 C45 100, 40 62, 40 62Z" fill="#fff" stroke="#e8e0d0" stroke-width="0.5"/>
+              <!-- Dress details -->
+              <path d="M15 75 Q25 80, 35 75" fill="none" stroke="#e8ddd0" stroke-width="0.8"/>
+              <path d="M12 88 Q25 94, 38 88" fill="none" stroke="#e8ddd0" stroke-width="0.8"/>
+              <!-- Dress top -->
+              <rect x="14" y="58" width="22" height="12" rx="4" fill="#fff" stroke="#e8e0d0" stroke-width="0.5"/>
+              <!-- Head -->
+              <circle cx="25" cy="38" r="22" fill="#f5dcc8"/>
+              <!-- Hair bun -->
+              <circle cx="35" cy="22" r="12" fill="#5a3820"/>
+              <path d="M8 30 C8 15, 18 8, 28 8 C38 8, 46 15, 45 28" fill="#5a3820"/>
+              <!-- Hair flowers -->
+              <circle cx="28" cy="13" r="2.5" fill="#f0d0d0" opacity="0.7"/>
+              <circle cx="34" cy="15" r="2" fill="#e8c0c0" opacity="0.6"/>
+              <circle cx="40" cy="19" r="2" fill="#f0d0d0" opacity="0.5"/>
+              <circle cx="24" cy="16" r="1.8" fill="#e8d0d0" opacity="0.6"/>
+              <!-- Eyes -->
+              <circle cx="18" cy="36" r="5" fill="#fff"/>
+              <circle cx="32" cy="36" r="5" fill="#fff"/>
+              <circle cx="19" cy="36" r="3" fill="#2c2c2c"/>
+              <circle cx="33" cy="36" r="3" fill="#2c2c2c"/>
+              <circle cx="20" cy="35" r="1" fill="#fff"/>
+              <circle cx="34" cy="35" r="1" fill="#fff"/>
+              <!-- Blush -->
+              <ellipse cx="12" cy="43" rx="4" ry="2.5" fill="#f0b0a0" opacity="0.5"/>
+              <ellipse cx="38" cy="43" rx="4" ry="2.5" fill="#f0b0a0" opacity="0.5"/>
+              <!-- Smile -->
+              <path d="M20 46 Q25 51, 30 46" fill="none" stroke="#8a6a5a" stroke-width="1.2" stroke-linecap="round"/>
+              <!-- Arm reaching to groom -->
+              <path d="M10 68 C4 66, 0 64, -4 62" fill="none" stroke="#f5dcc8" stroke-width="4.5" stroke-linecap="round"/>
+              <circle cx="-5" cy="61" r="3.5" fill="#f5dcc8"/>
+              <!-- Veil hint -->
+              <path d="M42 28 C50 35, 52 50, 48 62" fill="none" stroke="#fff" stroke-width="1" opacity="0.4"/>
+            </g>
+            <!-- Hearts between them -->
+            <g opacity="0.5">
+              <text x="98" y="55" font-size="8" fill="#c75050">♥</text>
+              <text x="90" y="45" font-size="5" fill="#c75050">♥</text>
+              <text x="105" y="48" font-size="6" fill="#c75050">♥</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Names -->
+    <div class="intro-names-section">
+      <span class="intro-name">Youssef</span>
+      <span class="intro-amp">&</span>
+      <span class="intro-name">Nada</span>
+    </div>
+
+    <!-- Gold ornament -->
+    <div class="intro-ornament">
+      <svg viewBox="0 0 220 25" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="ornGrad"><stop offset="0%" stop-color="transparent"/><stop offset="30%" stop-color="#c9a84c"/><stop offset="50%" stop-color="#e8d48b"/><stop offset="70%" stop-color="#c9a84c"/><stop offset="100%" stop-color="transparent"/></linearGradient></defs>
+        <line x1="0" y1="12" x2="80" y2="12" stroke="url(#ornGrad)" stroke-width="0.5"/>
+        <line x1="140" y1="12" x2="220" y2="12" stroke="url(#ornGrad)" stroke-width="0.5"/>
+        <!-- Center ornament -->
+        <path d="M100 12 C104 6, 108 4, 110 4 C112 4, 114 6, 114 8 C114 6, 116 4, 118 4 C120 4, 124 6, 120 12 C124 6, 128 4, 130 4 C132 4, 130 8, 126 12" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.7"/>
+        <path d="M100 12 C96 6, 92 4, 90 4 C88 4, 86 6, 86 8 C86 6, 84 4, 82 4 C80 4, 76 6, 80 12 C76 6, 72 4, 70 4 C68 4, 70 8, 74 12" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.7" transform="scale(-1,1) translate(-200,0)"/>
+        <circle cx="110" cy="12" r="2" fill="#c9a84c" opacity="0.5"/>
+      </svg>
+    </div>
+
+    <!-- Details -->
+    <div class="intro-details">
+      <div class="intro-date-main">1ST OF SEPTEMBER</div>
+      <div class="intro-date-year">2026</div>
+      <div class="intro-venue-line">Masjid Al-Sahaba</div>
+    </div>
+
+    <!-- Bottom ornament -->
+    <div class="intro-bottom-ornament">
+      <svg viewBox="0 0 220 25" width="160" xmlns="http://www.w3.org/2000/svg">
+        <line x1="0" y1="12" x2="80" y2="12" stroke="url(#ornGrad)" stroke-width="0.5"/>
+        <line x1="140" y1="12" x2="220" y2="12" stroke="url(#ornGrad)" stroke-width="0.5"/>
+        <path d="M100 12 C104 6, 108 4, 110 4 C112 4, 114 6, 114 8 C114 6, 116 4, 118 4 C120 4, 124 6, 120 12 C124 6, 128 4, 130 4 C132 4, 130 8, 126 12" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.7"/>
+        <path d="M100 12 C96 6, 92 4, 90 4 C88 4, 86 6, 86 8 C86 6, 84 4, 82 4 C80 4, 76 6, 80 12 C76 6, 72 4, 70 4 C68 4, 70 8, 74 12" fill="none" stroke="#c9a84c" stroke-width="0.8" opacity="0.7" transform="scale(-1,1) translate(-200,0)"/>
+        <circle cx="110" cy="12" r="2" fill="#c9a84c" opacity="0.5"/>
+      </svg>
+    </div>
+
+    <div class="intro-hint">اضغط للدخول</div>
+  </div>
+</div>
+
+<!-- ========== MAIN CONTENT ========== -->
+<div class="main-content" id="mainContent">
+
+<!-- NAVIGATION -->
+<nav class="nav" id="mainNav">
+  <div class="nav-logo">Y 🌹 N</div>
+  <ul class="nav-links">
+    <li><a href="#hero">الرئيسية</a></li>
+    <li><a href="#countdown">العد التنازلي</a></li>
+    <li><a href="#venue">المكان</a></li>
+  </ul>
+  <div class="nav-controls">
+    <button class="audio-toggle" id="audioToggle" title="تشغيل الصوت" aria-label="Toggle audio">♪</button>
+    <button class="theme-toggle" id="themeToggle" title="تبديل المظهر" aria-label="Toggle theme">☾</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-particles" id="heroParticles"></div>
+  <p class="hero-bismillah reveal">بسم الله الرحمن الرحيم</p>
+  <div class="hero-names reveal reveal-delay-1">
+    <div class="hero-names-text">يوسف <span class="hero-heart">🌹</span> ندى</div>
+  </div>
+  <div class="hero-gold-line reveal reveal-delay-2"></div>
+  <p class="hero-dua reveal reveal-delay-3">بارك الله لكما وبارك عليكما وجمع بينكما في خير</p>
+  <div class="hero-date-label reveal reveal-delay-4">١ سبتمبر ٢٠٢٦</div>
+  <div class="hero-scroll-hint">
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown-section" id="countdown">
+  <div class="section-ornament reveal">
+    <div class="ornament-line"></div>
+    <div class="ornament-diamond"></div>
+    <div class="ornament-line"></div>
+  </div>
+  <h2 class="section-title reveal">العد التنازلي ليومنا</h2>
+  <p class="section-subtitle reveal reveal-delay-1">كل لحظة تقربنا أكثر</p>
+  <div class="countdown-grid reveal reveal-delay-2">
+    <div class="countdown-item">
+      <span class="countdown-number" id="cdDays">--</span>
+      <span class="countdown-label">يوم</span>
+    </div>
+    <div class="countdown-item">
+      <span class="countdown-number" id="cdHours">--</span>
+      <span class="countdown-label">ساعة</span>
+    </div>
+    <div class="countdown-item">
+      <span class="countdown-number" id="cdMinutes">--</span>
+      <span class="countdown-label">دقيقة</span>
+    </div>
+    <div class="countdown-item">
+      <span class="countdown-number" id="cdSeconds">--</span>
+      <span class="countdown-label">ثانية</span>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story-section" id="story">
+  <div class="section-ornament reveal">
+    <div class="ornament-line"></div>
+    <div class="ornament-diamond"></div>
+    <div class="ornament-line"></div>
+  </div>
+  <h2 class="section-title reveal">قصتنا</h2>
+  <div class="story-verse reveal reveal-delay-1">
+    وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+  </div>
+  <p class="story-text reveal reveal-delay-2">
+    بفضل الله وكرمه، جمع الله قلبينا على الخير والمودة. ندعوكم لمشاركتنا فرحة هذا اليوم المبارك، يوم يجمعنا الله على سنة نبيه ﷺ. نسأل الله أن يبارك لنا ويبارك علينا ويجمع بيننا في خير.
+  </p>
+</section>
+
+<!-- EVENT DETAILS -->
+<section class="details-section" id="details">
+  <div class="section-ornament reveal">
+    <div class="ornament-line"></div>
+    <div class="ornament-diamond"></div>
+    <div class="ornament-line"></div>
+  </div>
+  <h2 class="section-title reveal">تفاصيل الحفل</h2>
+  <p class="section-subtitle reveal reveal-delay-1">نتشرف بدعوتكم لحضور حفل زفافنا</p>
+  <div class="timeline reveal reveal-delay-2">
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>📅 التاريخ</h3>
+        <p>١ سبتمبر ٢٠٢٦</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>🕌 المكان</h3>
+        <p>مسجد الصحابة</p>
+      </div>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <h3>💍 المناسبة</h3>
+        <p>حفل عقد القران والزفاف</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VENUE -->
+<section class="venue-section" id="venue">
+  <div class="section-ornament reveal">
+    <div class="ornament-line"></div>
+    <div class="ornament-diamond"></div>
+    <div class="ornament-line"></div>
+  </div>
+  <h2 class="section-title reveal">مكان الحفل</h2>
+  <div class="venue-card reveal reveal-delay-1">
+    <span class="venue-icon">🕌</span>
+    <h3 class="venue-name">مسجد الصحابة</h3>
+    <p class="venue-name-en">Masjid Al-Sahaba</p>
+    <a href="https://maps.app.goo.gl/3gt3yQapXNTYPawLA" target="_blank" rel="noopener" class="venue-btn">
+      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+      اضغط هنا للوصول للموقع
+    </a>
+  </div>
+</section>
+
+
+
+<!-- SCHEDULE -->
+<section class="schedule-section" id="schedule">
+  <div class="section-ornament reveal">
+    <div class="ornament-line"></div>
+    <div class="ornament-diamond"></div>
+    <div class="ornament-line"></div>
+  </div>
+  <h2 class="section-title reveal">برنامج الحفل</h2>
+  <div class="schedule-cards reveal reveal-delay-1">
+    <div class="schedule-card">
+      <div class="schedule-time">٥:٠٠</div>
+      <div class="schedule-divider"></div>
+      <div class="schedule-info">
+        <h4>استقبال الضيوف</h4>
+        <p>الترحيب بالأهل والأحباب</p>
+      </div>
+    </div>
+    <div class="schedule-card">
+      <div class="schedule-time">٦:٠٠</div>
+      <div class="schedule-divider"></div>
+      <div class="schedule-info">
+        <h4>عقد القران</h4>
+        <p>مراسم العقد المبارك</p>
+      </div>
+    </div>
+    <div class="schedule-card">
+      <div class="schedule-time">٧:٠٠</div>
+      <div class="schedule-divider"></div>
+      <div class="schedule-info">
+        <h4>حفل الزفاف</h4>
+        <p>الاحتفال بالمناسبة السعيدة</p>
+      </div>
+    </div>
+    <div class="schedule-card">
+      <div class="schedule-time">٩:٠٠</div>
+      <div class="schedule-divider"></div>
+      <div class="schedule-info">
+        <h4>الضيافة</h4>
+        <p>العشاء والتهاني</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-names">Youssef <span class="footer-heart">🌹</span> Nada</div>
+  <p class="footer-text">
+    نسأل الله أن يجمعنا بكم على خير
+    <br>
+    ١ سبتمبر ٢٠٢٦
+  </p>
+</footer>
+
+</div><!-- /main-content -->
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">↑</button>
+
+<!-- AUDIO: Maher Zain - Baraka Allahu Lakuma (بدون موسيقى) -->
+<!-- ⬇️ ضع رابط ملف MP3 للأنشودة هنا ⬇️ -->
+<audio id="bgAudio" loop preload="auto">
+  <source src="Baraka_Allahu_Lakuma.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+/* ============================================
+   INTRO CARD INTERACTION
+   ============================================ */
+(function() {
+  const intro = document.getElementById('introScreen');
+  const mainContent = document.getElementById('mainContent');
+  const nav = document.getElementById('mainNav');
+
+  intro.addEventListener('click', () => {
+    // Auto-play nasheed
+    const audio = document.getElementById('bgAudio');
+    const audioBtn = document.getElementById('audioToggle');
+    audio.play().then(() => {
+      audioBtn.textContent = '♫';
+      audioBtn.style.opacity = '1';
+      audioBtn.dataset.playing = 'true';
+    }).catch(() => {});
+
+    intro.classList.add('hidden');
+    setTimeout(() => {
+      intro.style.display = 'none';
+      mainContent.classList.add('visible');
+      nav.classList.add('visible');
+      initCountdown();
+      observeReveals();
+    }, 1200);
+  });
+})();
+
+/* ============================================
+   COUNTDOWN
+   ============================================ */
+function initCountdown() {
+  const weddingDate = new Date('2026-09-01T17:00:00');
+
+  function update() {
+    const now = new Date();
+    let diff = weddingDate - now;
+    if (diff < 0) diff = 0;
+
+    const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+    const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+    const de = document.getElementById('cdDays');
+    const he = document.getElementById('cdHours');
+    const me = document.getElementById('cdMinutes');
+    const se = document.getElementById('cdSeconds');
+
+    if (de) de.textContent = String(d).padStart(2, '0');
+    if (he) he.textContent = String(h).padStart(2, '0');
+    if (me) me.textContent = String(m).padStart(2, '0');
+    if (se) se.textContent = String(s).padStart(2, '0');
+  }
+
+  update();
+  setInterval(update, 1000);
+}
+
+/* ============================================
+   SCROLL REVEAL
+   ============================================ */
+function observeReveals() {
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('revealed');
+      }
+    });
+  }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+}
+
+/* ============================================
+   SCROLL PROGRESS
+   ============================================ */
+window.addEventListener('scroll', () => {
+  const scrollTop = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  const progress = docHeight > 0 ? scrollTop / docHeight : 0;
+  document.getElementById('scrollProgress').style.transform = `scaleX(${progress})`;
+
+  const btn = document.getElementById('backToTop');
+  if (scrollTop > 400) { btn.classList.add('visible'); }
+  else { btn.classList.remove('visible'); }
+
+  const sections = document.querySelectorAll('section[id]');
+  sections.forEach(sec => {
+    const top = sec.offsetTop - 100;
+    const bottom = top + sec.offsetHeight;
+    const link = document.querySelector(`.nav-links a[href="#${sec.id}"]`);
+    if (link) {
+      if (scrollTop >= top && scrollTop < bottom) { link.classList.add('active'); }
+      else { link.classList.remove('active'); }
+    }
+  });
+}, { passive: true });
+
+document.getElementById('backToTop').addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+/* ============================================
+   THEME TOGGLE
+   ============================================ */
+(function() {
+  const toggle = document.getElementById('themeToggle');
+  const html = document.documentElement;
+  let dark = false;
+
+  toggle.addEventListener('click', () => {
+    dark = !dark;
+    html.setAttribute('data-theme', dark ? 'dark' : '');
+    toggle.textContent = dark ? '☀' : '☾';
+  });
+})();
+
+/* ============================================
+   AUDIO TOGGLE
+   ============================================ */
+(function() {
+  const toggle = document.getElementById('audioToggle');
+  const audio = document.getElementById('bgAudio');
+
+  toggle.addEventListener('click', () => {
+    if (toggle.dataset.playing === 'true') {
+      audio.pause();
+      toggle.textContent = '♪';
+      toggle.style.opacity = '0.6';
+      toggle.dataset.playing = 'false';
+    } else {
+      audio.play().catch(() => {});
+      toggle.textContent = '♫';
+      toggle.style.opacity = '1';
+      toggle.dataset.playing = 'true';
+    }
+  });
+})();
+
+/* ============================================
+   SPARKLE CANVAS
+   ============================================ */
+(function() {
+  const canvas = document.getElementById('sparkleCanvas');
+  const ctx = canvas.getContext('2d');
+  let particles = [];
+  let w, h;
+
+  function resize() {
+    w = canvas.width = window.innerWidth;
+    h = canvas.height = window.innerHeight;
+  }
+
+  resize();
+  window.addEventListener('resize', resize);
+
+  class Particle {
+    constructor() { this.reset(); }
+    reset() {
+      this.x = Math.random() * w;
+      this.y = Math.random() * h;
+      this.size = Math.random() * 2 + 0.5;
+      this.speedY = -(Math.random() * 0.3 + 0.1);
+      this.speedX = (Math.random() - 0.5) * 0.2;
+      this.opacity = Math.random() * 0.2 + 0.03;
+      this.life = 0;
+      this.maxLife = 300 + Math.random() * 200;
+    }
+    update() {
+      this.x += this.speedX;
+      this.y += this.speedY;
+      this.life++;
+      if (this.life > this.maxLife || this.y < -10) this.reset();
+    }
+    draw() {
+      const fade = 1 - this.life / this.maxLife;
+      ctx.globalAlpha = this.opacity * fade;
+      ctx.fillStyle = '#c9a84c';
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+      ctx.fill();
+    }
+  }
+
+  for (let i = 0; i < 30; i++) {
+    const p = new Particle();
+    p.life = Math.random() * p.maxLife;
+    particles.push(p);
+  }
+
+  function animate() {
+    ctx.clearRect(0, 0, w, h);
+    particles.forEach(p => { p.update(); p.draw(); });
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(animate);
+  }
+
+  animate();
+})();
+
+/* ============================================
+   FLOATING DECORATIONS
+   ============================================ */
+(function() {
+  const container = document.getElementById('floatingDecor');
+  const symbols = ['✦', '✧', '◇', '❋', '✿', '⟡'];
+  for (let i = 0; i < 8; i++) {
+    const el = document.createElement('div');
+    el.className = 'float-element';
+    el.textContent = symbols[i % symbols.length];
+    el.style.left = (10 + Math.random() * 80) + '%';
+    el.style.top = (5 + Math.random() * 90) + '%';
+    el.style.setProperty('--dur', (8 + Math.random() * 8) + 's');
+    el.style.setProperty('--delay', (Math.random() * 5) + 's');
+    el.style.fontSize = (1 + Math.random() * 1.5) + 'rem';
+    container.appendChild(el);
+  }
+})();
+</script>
+</body>
+</html>
